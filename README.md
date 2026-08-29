@@ -19,7 +19,7 @@ A retail business needs to know which products drive profit, which sales reps ar
 ## Dashboard Walkthrough
 
 ### Overview
-![Sales and Sales Rep Performance Overview](assets/01-overview.jpg)
+![Sales and Sales Rep Performance Overview](assets/01-overview.JPG)
 
 Headline KPIs — 2bn revenue, 2bn COGS, 466M profit, 2,098 total customers — filterable by product category (Electronics, Furniture, Home Appliances) and region (East, North, South, West). Supporting visuals cover product profitability, sales rep revenue ranking, COGS by city, and monthly revenue trend.
 
